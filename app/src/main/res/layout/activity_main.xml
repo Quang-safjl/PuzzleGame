@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    android:padding="24dp">
+
+    <!-- Tiêu đề lệch trái + hạ thấp -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Xếp hình Puzzle"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#1E2A38"
+        android:shadowColor="#55000000"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="6"
+        android:layout_marginTop="200dp"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="24dp" />
+
+
+
+
+    <!-- Nút Chơi game -->
+    <Button
+        android:id="@+id/btnPlay"
+        android:layout_width="230dp"
+        android:layout_height="55dp"
+        android:layout_below="@id/tvTitle"
+        android:layout_marginTop="35dp"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="24dp"
+        android:text="Chơi game"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#8B4513"
+        android:elevation="6dp"
+        android:padding="10dp" />
+
+    <!-- Nút Thành tích -->
+    <Button
+        android:id="@+id/btnRecord"
+        android:layout_width="230dp"
+        android:layout_height="55dp"
+        android:layout_below="@id/btnPlay"
+        android:layout_marginTop="18dp"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="24dp"
+        android:text="🏆 Thành tích"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#8B4513"
+        android:elevation="6dp"
+        android:padding="10dp" />
+
+    <Button
+        android:id="@+id/btnUsage"
+        android:layout_width="230dp"
+        android:layout_height="55dp"
+        android:layout_below="@id/btnPlay"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="95dp"
+        android:backgroundTint="#8B4513"
+        android:elevation="6dp"
+        android:padding="10dp"
+        android:text="Thông tin sử dụng"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+</RelativeLayout>

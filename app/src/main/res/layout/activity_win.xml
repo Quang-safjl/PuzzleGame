@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/background"
+    android:padding="24dp">
+
+    <!-- CARD -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="28dp"
+        android:background="@drawable/card_bg"
+        android:elevation="10dp">
+
+        <!-- Chúc mừng -->
+        <TextView
+            android:id="@+id/tvCongrat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎉 Chúc mừng!"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:layout_marginBottom="22dp" />
+
+        <!-- Thời gian hoàn thành -->
+        <TextView
+            android:id="@+id/tvCurrentTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⏱ Thời gian hoàn thành: 00:00"
+            android:textSize="20sp"
+            android:textColor="#F0F0F0"
+            android:layout_marginBottom="10dp"
+            android:gravity="center" />
+
+        <!-- Best time -->
+        <TextView
+            android:id="@+id/tvBestTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🏆 Kỷ lục: 00:00"
+            android:textSize="20sp"
+            android:textColor="#F0F0F0"
+            android:layout_marginBottom="28dp"
+            android:gravity="center" />
+
+        <!-- Nút chơi lại -->
+        <Button
+            android:id="@+id/btnPlayAgain"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:backgroundTint="#8B4513"
+            android:text="Chơi lại"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginBottom="14dp"
+            android:gravity="center" />
+
+        <!-- Nút về menu -->
+        <Button
+            android:id="@+id/btnBackHome"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:backgroundTint="#8B4513"
+            android:text="Về menu chính"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:gravity="center" />
+    </LinearLayout>
+
+</LinearLayout>

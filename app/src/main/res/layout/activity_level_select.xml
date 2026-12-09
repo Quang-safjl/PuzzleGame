@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/background"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="387dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="110dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <!-- Tiêu đề -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:text="Chọn Ải"
+            android:textColor="#2C3E50"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <!-- Grid các nút Ải -->
+        <GridLayout
+            android:id="@+id/gridLevels"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:alignmentMode="alignMargins"
+            android:columnCount="3"
+            android:useDefaultMargins="true">
+
+            <!-- Nút Ải 1 -->
+            <Button
+                android:id="@+id/btnLevel1"
+                android:layout_margin="8dp"
+                android:backgroundTint="#8B4513"
+                android:drawablePadding="10dp"
+                android:gravity="center"
+                android:minWidth="110dp"
+                android:minHeight="70dp"
+                android:text="Ải 1"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp" />
+
+            <!-- Nút Ải 2 -->
+            <Button
+                android:id="@+id/btnLevel2"
+                android:layout_margin="8dp"
+                android:backgroundTint="#8B4513"
+                android:drawablePadding="10dp"
+                android:gravity="center"
+                android:minWidth="110dp"
+                android:minHeight="70dp"
+                android:text="Ải 2"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp" />
+
+            <!-- Nút Ải 3 -->
+            <Button
+                android:id="@+id/btnLevel3"
+                android:layout_margin="8dp"
+                android:backgroundTint="#8B4513"
+                android:drawablePadding="10dp"
+                android:gravity="center"
+                android:minWidth="110dp"
+                android:minHeight="70dp"
+                android:text="Ải 3"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp" />
+
+            <!-- Nút Ải 4 -->
+            <Button
+                android:id="@+id/btnLevel4"
+                android:layout_margin="8dp"
+                android:backgroundTint="#8B4513"
+                android:drawablePadding="10dp"
+                android:gravity="center"
+                android:minWidth="110dp"
+                android:minHeight="70dp"
+                android:text="Ải 4"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp" />
+
+            <!-- Nút Ải 5 -->
+            <Button
+                android:id="@+id/btnLevel5"
+                android:layout_margin="8dp"
+                android:backgroundTint="#8B4513"
+                android:drawablePadding="10dp"
+                android:gravity="center"
+                android:minWidth="110dp"
+                android:minHeight="70dp"
+                android:text="Ải 5"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp" />
+
+            <!-- Nút Ải 6 -->
+            <Button
+                android:id="@+id/btnLevel6"
+                android:layout_margin="8dp"
+                android:backgroundTint="#8B4513"
+                android:drawablePadding="10dp"
+                android:gravity="center"
+                android:minWidth="110dp"
+                android:minHeight="70dp"
+                android:text="Ải 6"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp" />
+
+        </GridLayout>
+
+        <!-- Nút quay lại -->
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:backgroundTint="#B3543E"
+            android:text="Quay lại"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp" />
+
+    </LinearLayout>
+</LinearLayout>
